@@ -110,4 +110,4 @@ Kubernetes testbed with shadow-mode validation · web console and database back-
 
 ## Author
 
-Magesh C M (212223220053) · Guide: Dr. Malathi K · Department of Information Technology, Saveetha Engineering College.
+Raja Gopal V (212223240134) · Guide: Dr. G. Arul Dalton · Department of CSE, Saveetha Engineering College.
